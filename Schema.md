@@ -12,6 +12,14 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
+
+
+## states
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| states      | string    | not null              |
+
 ## Property
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
