@@ -12,14 +12,6 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-
-
-## states
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| states      | string    | not null              |
-
 ## Property
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -30,6 +22,11 @@
 | year          | integer   | not null                       |
 | sqt/ft        | integer   | not null                       |
 | owner_id      | integer   | not null, indexed, foreign key |
+| Address     | varchar   | not null              |
+| city        | string    | not null              |
+| Zip code    | integer   | not null              |
+| details     | text      | not null              |
+| state       | string    | not null              |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
