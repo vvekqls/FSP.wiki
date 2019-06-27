@@ -16,7 +16,6 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| location      | string    | not null                       |
 | price         | integer   | not null                       |
 | property type | string    | not null                       |
 | year          | integer   | not null                       |
