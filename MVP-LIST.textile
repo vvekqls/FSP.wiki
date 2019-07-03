@@ -14,10 +14,12 @@ Yollow, a Zillow, is a online real estate application that allows users and agen
 * users can search houses properties in search bar.
 5. Categories
 * users can sort by different categories to search properties like (price, place, location, etc.)
-6. Profile (07/10/2019, 1 day)
+6. Application (07/10/2019, 1 day)
+* Application: Users can apply application to host.
+
+7. Production README (07/11/2019, 0.5 days)
+
+8. Profile (Bonus)
 
 * Users have a profile
 * Users have a private profile of their own saved properties.
-
-* Users can search for other users through text to see that user's profile
-7. Production README (07/11/2019, 0.5 days)
