@@ -13,9 +13,9 @@ The following routes will render the components in the between NavBar and Footer
   * SessionForm
 * /signup
   * SessionForm
-* /property
-  * property Index
-  * property 
+* /properties
+  * properties Index
+  * properties 
 * /users/:userId
   * User profile
   * list of save properties
