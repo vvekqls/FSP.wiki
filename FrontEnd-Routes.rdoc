@@ -19,9 +19,6 @@ The following routes will render the components in the between NavBar and Footer
 * /users/:userId
   * User profile
   * list of save properties
-* /property/new
-  * Property Application Form
-* /property/:propertyId
-  * PropertyShow
-* /property/:propertyId/edit
-  * PropertyEdit
+
+* /properties/:propertyId
+  * PropertiesShow
