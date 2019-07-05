@@ -1,54 +1,53 @@
 {
   entities: {
-    Property: {
+    homes: {
       1: {
-        id: 1,
-        address: address,
-        city: city,
-        state: state,
-        zip_code: zip_code,
-        price: price,
-        details: info,
-        year: year,
-        property_type: property_type,
-        sqt/ft: sqt_ft,
-        ownerId: 1,
+        id: 11,
+        address: "111 Jones St, San Francisco, CA 94102",
+        latitude: 31.123233,
+        longitude: -71.23423428,
+        price: 600,000
+        hometype: house,
+        beds: 6,
+        baths: 6,
+        price: 1,
+        sale: true,
+        rent: true,
+        owner_id: 11
       },
       2: {
-        id: 2,
-        address: address,
-        city: city,
-        state: state,
-        zip_code: zip_code,
-        price: price,
-        details: info,
-        year: year,
-        property_type: property_type,
-        sqt/ft: sqt_ft,
-        ownerId: 2,
-      },
-      3: {
-        id: 3,
-        address: address,
-        city: city,
-        state: state,
-        zip_code: zip_code,
-        price: price,
-        details: info,
-        year: year,
-        property_type: property_type,
-        sqt/ft: sqt_ft,
-        ownerId: 2,
+        id: 9,
+        address: "888 Battery St SF, CA, 90145",
+        latitude: 39.123123,
+        longitude: -93.1231233,
+        hometype: Condo,
+        beds: 2,
+        baths: 2,
+        price: 28000,
+        sale: false,
+        rent: true,
+        owner_id: 25
       }
     },
     users: {
-      1: {
-        id: 1,
-        username: "johhnyboy",      
-      },
       2: {
         id: 2,
-        username: "appacademy",
+        username: "pal8cho",
+        savedHomes: [9, 11]
+      },
+      25: {
+        id: 25,
+        username: "natacia"
       }
     }
-  }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    sessionErrors: ["Incorrect username/password combination"],
+    PropertyForm: ["Property information cannot be blank"],
+    search: ["Address doesn't exist"]
+  },
+  session: { currentUserId: 2 }
+}
