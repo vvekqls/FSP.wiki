@@ -23,7 +23,7 @@
         hometype: Condo,
         beds: 2,
         baths: 2,
-        price: 28000,
+        price: 2800,
         sale: false,
         rent: true,
         owner_id: 25
