@@ -28,6 +28,8 @@
 | details       | text      | not null                       |
 | bed room      | integer   |                                |
 | bath room     | integer   |                                |
+| sale          | boolean   | not null                       |
+| rent          | boolean   | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
