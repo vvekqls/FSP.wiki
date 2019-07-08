@@ -7,20 +7,20 @@ Yollow, a Zillow, is a online real estate application that allows users and agen
   * Users can use a demo login to try the site
   * Users can't use certain features without logging in (applying for house application)
 
-**3. Properties (07/06/2019, 3 days)**
+**3. Properties (07/06/2019, 2 days)**
   * Show view 
   * Index View
 
-**4. Map (07/08/2019, 2 days)**
+**4. Map (07/09/2019, 2 days)**
   * users can search houses properties in search bar.
 
-**5. Categories**
+**5. Categories (07/10/2019, 1 days)**
   * users can sort by different categories to search properties like (price, place, location, etc.)
 
-**6. Application (07/10/2019, 1 day)**
+**6. Application (07/11/2019, 1 day)**
   * Application: Users can apply application to host.
 
-**7. Production README (07/11/2019, 0.5 days)**
+**7. Production README (07/12/2019, 0.5 days)**
 
 **8. Profile (Bonus)**
 
