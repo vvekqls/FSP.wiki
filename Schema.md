@@ -17,17 +17,12 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | price         | integer   | not null                       |
-| property type | string    | not null                       |
-| year          | integer   |                                |
-| sqt/ft        | integer   | not null                       |
 | owner_id      | integer   | not null, indexed, foreign key |
-| address       | string    |                                |
-| city          | string    |                                | 
-| latitude      | float     |                                |
-| longitude     | float     |                                |
-| details       | text      | not null                       |
-| bed room      | integer   |                                |
-| bath room     | integer   |                                |
+| address       | string    | not null                       |
+| latitude      | float     | not null                       |
+| longitude     | float     | not null                       |
+| beds          | integer   | not null                       |
+| baths         | integer   | not null                       |
 | sale          | boolean   | not null                       |
 | rent          | boolean   | not null                       |
 | created_at    | datetime  | not null                       |
