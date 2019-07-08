@@ -10,4 +10,7 @@ session
 Properties
  * GET /api/properties - returns relevant properties 
  * GET /api/properties/:id - returns property
+ * POST/ api/properties/ - create property
+ * PATCH/ api/properties/:id/ - Update property
+ * DELETE/ api/properties/:id/ -Delete property
  
