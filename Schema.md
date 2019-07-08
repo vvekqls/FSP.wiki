@@ -36,13 +36,15 @@
 * owner_id references users
 * index on [:owner_id], unique true
  
-## Photos
+## Saves
 |   column name | data type | details                   |
 |-------------- |-----------|---------------------------|
 | id            | integer   | not null, primary key     |
-| property id   | integer   | not null, indexe          |
-| image         | string    |                           |
+| owner_id   | integer   | not null, index          |
+| property_id         | string    |  not null, index                          |
 | image content type | string    |                      |
 
+* owner id reference users
 * property id reference properties
+* index on [:owner_id], unique true
 * index on [:property_id], unique true
