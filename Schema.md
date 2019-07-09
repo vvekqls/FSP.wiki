@@ -34,10 +34,10 @@
 ## Saves
 |   column name | data type | details                   |
 |-------------- |-----------|---------------------------|
-| id            | integer   | not null, primary key     |
-| owner_id   | integer   | not null, index          |
-| property_id         | string    |  not null, index                          |
-| image content type | string    |                      |
+| `id`            | integer   | not null, primary key     |
+| `owner_id`   | integer   | not null, index          |
+| `property_id`         | string    |  not null, index                          |
+| `image_content_type` | string    |                      |
 
 * `owner_id` reference `users`
 * `property_id` reference `properties`
