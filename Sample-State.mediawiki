@@ -7,7 +7,7 @@
         latitude: 31.123233,
         longitude: -71.23423428,
         price: 600,000
-        hometype: house,
+        home_type: House,
         beds: 6,
         baths: 6,
         price: 1,
